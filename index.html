@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Samyak Sharma | Portfolio</title>
+</head>
+<body class="dark-theme">
+
+    <!-- Preloader Section -->
+    <div class="preloader">
+        <div class="loader-logo">hello</div>
+        <div class="loader-gate-left"></div>
+        <div class="loader-gate-right"></div>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <a href="#" class="logo"><span>Samyak</span> Sharma</a>
+        <div class="header-right">
+            <nav class="icon-nav">
+                <a href="#home" class="active" data-tooltip="Home"><i class="fas fa-home"></i><span class="nav-text">Home</span></a>
+                <a href="#about" data-tooltip="About"><i class="fas fa-user"></i><span class="nav-text">About</span></a>
+                <a href="#skills" data-tooltip="Skills"><i class="fas fa-cogs"></i><span class="nav-text">Skills</span></a>
+                <a href="#projects" data-tooltip="Projects"><i class="fas fa-project-diagram"></i><span class="nav-text">Projects</span></a>
+                <a href="#certifications" data-tooltip="Certifications"><i class="fas fa-certificate"></i><span class="nav-text">Certs</span></a>
+                <a href="#timeline" data-tooltip="Timeline"><i class="fas fa-calendar-alt"></i><span class="nav-text">Timeline</span></a>
+                <a href="#contact" data-tooltip="Contact"><i class="fas fa-envelope"></i><span class="nav-text">Contact</span></a>
+            </nav>
+            <button id="theme-toggle">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+        <div class="progress-bar-container">
+            <div class="progress-bar"></div>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-img reveal">
+            <img src="assets/main.jpg" alt="Profile Image" class="profile-img" onerror="this.src='https://via.placeholder.com/400x400?text=Samyak+Sharma'">
+        </div>
+        <div class="home-content">
+            <h1 class="reveal">Hi, It's <span>Samyak Sharma</span></h1>
+            <h3>I'm a
+                <div class="dynamic-text">
+                    <div class="text-wrapper">
+                        <span>Java Developer!</span>
+                        <span>MySQL Expert!</span>
+                        <span>AI/ML Enthusiast!</span>
+                        <span>Problem Solver!</span>
+                    </div>
+                </div>
+            </h3>
+            <p class="reveal">A passionate and driven BCA student with a strong foundation in Java, MySQL, and Spring Boot. I am enthusiastic about developing innovative solutions and continuously expanding my skills in the ever-evolving tech landscape. My goal is to leverage my knowledge to contribute to impactful projects and grow as a professional in the software industry.</p>
+            <div class="social-icons reveal">
+                <a href="https://www.linkedin.com/in/samyak-sharma-89288b309/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/samyaksharma0007" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <a href="#about" class="btn reveal">See My Work</a>
+        </div>
+    </section>
+
+    <!-- Main Content Wrapper -->
+    <main id="main-content">
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="reveal">About Me 🧠</h2>
+            <div class="about-content reveal">
+                <h3>A Passionate Java Developer Crafting Robust Backend Solutions</h3>
+                <p>I thrive on turning complex problems into elegant, user-friendly applications. My journey in tech is driven by a deep passion for learning and a commitment to building software that makes a difference. With a solid background in Java and a keen interest in machine learning, I'm always excited to take on new challenges and collaborate on innovative projects.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-briefcase"></i>
+                        <div>
+                            <h4>2+ Years</h4>
+                            <p>Experience</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>5+ Projects</h4>
+                            <p>Completed</p>
+                        </div>
+                    </div>
+                     <div class="stat-item">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <h4>24/7</h4>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="reveal">Skills & Technologies 🚀</h2>
+            <div class="skills-marquee reveal">
+                <div class="skills-logos">
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" /><span class="skill-name">Java</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" /><span class="skill-name">MySQL</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" /><span class="skill-name">Spring</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" /><span class="skill-name">Python</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" /><span class="skill-name">Pandas</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" /><span class="skill-name">Scikit-learn</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pygame/pygame-original.svg" alt="Pygame" /><span class="skill-name">Pygame</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/gradio.svg" alt="Gradio" class="invert-on-dark" /><span class="skill-name">Gradio</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" /><span class="skill-name">React</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" /><span class="skill-name">JavaScript</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" /><span class="skill-name">MongoDB</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" /><span class="skill-name">TypeScript</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/openai.svg" alt="ChatGPT" class="invert-on-dark" /><span class="skill-name">ChatGPT</span></div>
+                    <div class="skill-item"><svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" class="skill-logo-svg"><title>Gemini</title><defs><linearGradient id="geminiGradient" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#8E44AD;stop-opacity:1" /><stop offset="100%" style="stop-color:#3498DB;stop-opacity:1" /></linearGradient></defs><path fill="url(#geminiGradient)" d="M128 0l27.8 80.6H244l-72.2 52.4 27.8 80.6L128 161.2 56.4 213.6l27.8-80.6L12 80.6h88.2z"/></svg><span class="skill-name">Gemini</span></div>
+                    <div class="skill-item"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/perplexity.svg" alt="Perplexity AI" class="invert-on-dark" /><span class="skill-name">Perplexity</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="reveal">Projects 📂</h2>
+            <div class="project-cards">
+                <!-- NEW PROJECT ADDED HERE -->
+                <div class="card reveal">
+                    <h3>🏥 AI Healthcare Assistant</h3>
+                    <ul>
+                        <li>🩺 Intelligent assistance for medical queries</li>
+                        <li>🤖 Uses Machine Learning for health insights</li>
+                        <li>📊 Automated health management support</li>
+                        <li>🛠 Built with Python, AI & ML algorithms</li>
+                    </ul>
+                    <a class="view-code" href="https://github.com/samyaksharma0007/AI-Healthcare-Assistant" target="_blank">🔗 View Code</a>
+                </div>
+
+                <div class="card reveal">
+                    <h3>🚗 Car Price Predictor</h3>
+                    <ul>
+                        <li>🔍 Predicts car prices based on features like brand, year, fuel type</li>
+                        <li>📈 Trained with regression models and Pandas</li>
+                        <li>🧠 Focused on high accuracy and clean UI</li>
+                        <li>🛠 Built using Python, Jupyter, Scikit-learn</li>
+                    </ul>
+                    <a class="view-code" href="https://github.com/samyaksharma0007/Car-Price-Predictor.git" target="_blank">🔗 View Code</a>
+                </div>
+                <div class="card reveal">
+                    <h3>👤 Smart Attendance System</h3>
+                    <ul>
+                        <li>📸 Automates attendance using face recognition</li>
+                        <li>⚙️ Built with Python, OpenCV, and face_recognition</li>
+                        <li>💾 Records attendance data in real-time</li>
+                        <li>⏱️ Streamlines the process of tracking presence</li>
+                    </ul>
+                    <a class="view-code" href="https://github.com/samyaksharma0007/Smart-Attendance-System-using-Face-Recognition" target="_blank">🔗 View Code</a>
+                </div>
+                <div class="card reveal">
+                    <h3>📄 AI Resume Matcher</h3>
+                    <ul>
+                        <li>🤖 Scores resumes against job descriptions</li>
+                        <li>✨ Uses NLP and cosine similarity for matching</li>
+                        <li>📊 Helps recruiters find the best candidates faster</li>
+                        <li>🛠️ Built with Python, NLTK, and Scikit-learn</li>
+                    </ul>
+                    <a class="view-code" href="https://github.com/samyaksharma0007/ai-resume-matcher" target="_blank">🔗 View Code</a>
+                </div>
+                 <div class="card reveal">
+                    <h3>🤖 Chat-Bot AI</h3>
+                    <ul>
+                        <li>📚 Upload PDFs and ask natural language questions</li>
+                        <li>🔎 Retrieves and cites answers directly from your documents</li>
+                        <li>⚡ Works fully offline using FAISS + Sentence Transformers</li>
+                        <li>🛠 Built with Python, Gradio, and Ollama LLMs</li>
+                    </ul>
+                    <a class="view-code" href="https://github.com/samyaksharma0007/pdf-chat" target="_blank">🔗 View Code</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications">
+            <h2 class="reveal">Certifications 🏆</h2>
+            <div class="cert-cards">
+                <!-- ORACLE CERTIFICATE ADDED AT THE TOP -->
+                <div class="cert-card-container reveal">
+                    <div class="cert-card" onclick="this.classList.toggle('is-flipped')">
+                        <div class="cert-card-face cert-card-front">
+                            <div class="cert-img-preview">
+                                <!-- Ensure you rename your uploaded file to oracle_certificate.jpg -->
+                                <img src="assets/oracle_certificate.png" alt="Oracle AI Certificate" onerror="this.src='https://via.placeholder.com/500x355?text=Oracle+AI+Certificate'">
+                            </div>
+                            <div class="cert-front-details">
+                                <h3>Oracle AI Foundations</h3>
+                                <p>Oracle University</p>
+                                <small>Click to see details</small>
+                            </div>
+                        </div>
+                        <div class="cert-card-face cert-card-back">
+                            <!-- Ensure you rename your uploaded file to oracle_certificate.jpg -->
+                            <img src="assets/oracle_certificate.png" alt="Oracle AI Certificate Full" onerror="this.src='https://via.placeholder.com/500x355?text=Oracle+AI+Certificate'">
+                            <div class="cert-back-details">
+                                <h3>OCI 2025 AI Foundations Associate</h3>
+                                <p>Earned on September 13, 2025. Credential ID: 322351752OCI25AICFA. Recognized by Oracle Corporation for demonstrating fundamental knowledge of Artificial Intelligence and Machine Learning workloads.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-card-container reveal">
+                    <div class="cert-card" onclick="this.classList.toggle('is-flipped')">
+                        <div class="cert-card-face cert-card-front">
+                            <div class="cert-img-preview">
+                                <img src="assets/mainimage3.jpg" alt="Java Certificate Preview"> 
+                            </div>
+                            <div class="cert-front-details">
+                                <h3>40-Day Java Training</h3>
+                                <p>SK Deft</p>
+                                <small>Click to see details</small>
+                            </div>
+                        </div>
+                        <div class="cert-card-face cert-card-back">
+                            <img src="assets/mainimage3.jpg" alt="Java Certificate Full">
+                            <div class="cert-back-details">
+                                <h3>Java Training Program</h3>
+                                <p>This intensive 40-day program in 2024 provided a deep dive into core Java principles, object-oriented programming, and data structures. The hands-on experience was crucial for building robust backend logic for my personal projects.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-card-container reveal">
+                     <div class="cert-card" onclick="this.classList.toggle('is-flipped')">
+                        <div class="cert-card-face cert-card-front">
+                            <div class="cert-img-preview">
+                                 <img src="assets/mainimage2.jpg" alt="Python Certificate Preview">
+                            </div>
+                             <div class="cert-front-details">
+                                <h3>Python Essentials</h3>
+                                <p>Scaler Topics</p>
+                                <small>Click to see details</small>
+                            </div>
+                        </div>
+                        <div class="cert-card-face cert-card-back">
+                            <img src="assets/mainimage2.jpg" alt="Python Certificate Full">
+                            <div class="cert-back-details">
+                                <h3>Python for Beginners</h3>
+                                <p>Completed in March 2025, this course solidified my Python fundamentals. The skills learned through its 16 modules and 10 challenges were directly applied in developing the Snake Game and the data processing scripts for the Car Price Predictor.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-card-container reveal">
+                    <div class="cert-card" onclick="this.classList.toggle('is-flipped')">
+                        <div class="cert-card-face cert-card-front">
+                            <div class="cert-img-preview">
+                                <img src="assets/mainimage4.png" alt="Employability Programme Certificate Preview">
+                            </div>
+                            <div class="cert-front-details">
+                                <h3>Employability Enhancement</h3>
+                                <p>Centum Foundation</p>
+                                <small>Click to see details</small>
+                            </div>
+                        </div>
+                        <div class="cert-card-face cert-card-back">
+                            <img src="assets/mainimage4.png" alt="Employability Programme Certificate Full">
+                            <div class="cert-back-details">
+                                <h3>Employability Enhancement Programme</h3>
+                                <p>Completed in July 2025 in Kanpur, this programme from the Centum Foundation focused on key employability skills. The curriculum, part of the Next Generation Initiative, was designed to bridge the gap between academic knowledge and industry requirements, enhancing professional readiness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="timeline">
+            <h2 class="reveal">Timeline 🕒</h2>
+            <div class="timeline-container">
+                 <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>🚀 Advancing in AI & Machine Learning</h3>
+                        <p>Focused on building intelligent applications using AI/ML, including the development of a PDF-based Chat-Bot AI and exploring advanced frameworks like PyTorch.</p>
+                        <span class="date">2025</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>💻 Strengthening Development & Projects</h3>
+                        <p>Gained practical experience by building hands-on projects like the Car Price Predictor and a classic Snake Game, enhancing my skills in data analysis and object-oriented programming.</p>
+                         <span class="date">2024</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="reveal">Get In Touch 📬</h2>
+            <div class="contact-container reveal">
+                <div class="contact-details">
+                    <h3>Contact Info</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to collaborate. Feel free to reach out!</p>
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>sharmasamyak101@gmail.com</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 9336043800</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Kanpur, Uttar Pradesh, India</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send me a Message</h3>
+                    <form onsubmit="handleFormSubmit(event)">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3 class="footer-logo"><span>Samyak</span> Sharma</h3>
+                <p>A passionate developer focused on creating elegant and effective solutions to complex problems. Let's connect and build something amazing together.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Me</h3>
+                <div class="footer-social-icons">
+                    <a href="https://www.linkedin.com/in/samyak-sharma-89288b309/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/samyaksharma0007" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/_._sammy_._07/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://x.com/Samyakthe1320" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                 <div class="footer-subscribe">
+                    <p>Stay updated with my latest projects!</p>
+                    <form onsubmit="handleFormSubmit(event)">
+                        <input type="email" placeholder="your-email@example.com" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Samyak Sharma. All Rights Reserved.</p>
+            <div class="footer-policy-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social Bar -->
+    <div class="side-social-bar">
+        <a href="https://www.linkedin.com/in/samyak-sharma-89288b309/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/samyaksharma0007" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <div class="line"></div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-up-btn"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Main Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
